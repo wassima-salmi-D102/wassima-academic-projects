@@ -1,16 +1,16 @@
 # wassima-academic-projects
 My academic projects in Data Analysis, Business Intelligence and Decision Support
-About Me
+# About Me
 
 I am a second-year Master's student in Decision Engineering (Ingénierie de la Décision), with a Bachelor's degree in Economics and Management ( licence en économie et gestion ).
 
-Academic Background
+# Academic Background
 
 Master's Degree in Decision Engineering – In Progress
 
 Bachelor's Degree in Economics and Management
 
-Areas of Interest
+# Areas of Interest
 
 Data Analysis
 
@@ -27,7 +27,7 @@ Statistics and Econometrics
 Project Management
 
 
-Technical Skills
+# Technical Skills
 
 Excel – Intermediate
 
@@ -37,10 +37,10 @@ SQL – Intermediate
 
 Python – Beginner
 
-Academic Projects
+# Academic Projects
 
 Projects will be added and organized here as they are completed.
 
-Contact
+# Contact
 
 Feel free to connect with me on GitHub.
